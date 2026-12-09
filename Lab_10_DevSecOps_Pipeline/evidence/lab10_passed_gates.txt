@@ -1,0 +1,30 @@
+$ npm ci
+added 65 packages, and audited 66 packages in 1s
+
+31 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+[exit code: 0]
+
+$ npm test --if-present
+
+> sample-app@1.0.0 test
+> node --test
+
+✔ GET /health returns ok (73.5029ms)
+✔ unknown route returns 404 (6.6702ms)
+✔ x-powered-by header is not exposed (3.7365ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 369.8459
+[exit code: 0]
+
+$ npm audit --audit-level=high
+found 0 vulnerabilities
+[exit code: 0]

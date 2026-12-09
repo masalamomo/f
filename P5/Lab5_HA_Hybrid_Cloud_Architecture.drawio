@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net" agent="Gemini">
+  <diagram id="lab5-ha-hybrid-cloud" name="Lab 5 - HA Hybrid Cloud">
+    <mxGraphModel dx="1692" dy="703" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="users" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f4ea;strokeColor=#34a853;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;Users&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="30" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dns" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f0fe;strokeColor=#4285f4;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;DNS / Traffic&lt;/b&gt;&lt;br&gt;Router" vertex="1">
+          <mxGeometry height="65" width="140" x="30" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud_net" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#9aa0a6;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#3c4043;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Cloud Network" vertex="1">
+          <mxGeometry height="440" width="740" x="210" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="lb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f0fe;strokeColor=#4285f4;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;Load Balancer&lt;/b&gt;&lt;br&gt;Health checks" vertex="1">
+          <mxGeometry height="75" width="175" x="235" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="az1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#9aa0a6;strokeWidth=1.2;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#3c4043;" value="Availability Zone 1" vertex="1">
+          <mxGeometry height="155" width="470" x="445" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="app1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f0fe;strokeColor=#4285f4;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;App instance 1&lt;/b&gt;&lt;br&gt;App subnet" vertex="1">
+          <mxGeometry height="75" width="175" x="475" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="db_pri" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3e6;strokeColor=#d9822b;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;Database Primary&lt;/b&gt;&lt;br&gt;DB subnet" vertex="1">
+          <mxGeometry height="75" width="175" x="715" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="az2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#9aa0a6;strokeWidth=1.2;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#3c4043;" value="Availability Zone 2" vertex="1">
+          <mxGeometry height="165" width="470" x="445" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="app2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f0fe;strokeColor=#4285f4;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;App instance 2&lt;/b&gt;&lt;br&gt;App subnet" vertex="1">
+          <mxGeometry height="75" width="175" x="475" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="db_stby" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3e6;strokeColor=#d9822b;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;Database Standby&lt;/b&gt;&lt;br&gt;DB subnet" vertex="1">
+          <mxGeometry height="75" width="175" x="715" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="on_prem" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#9aa0a6;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#3c4043;" value="On-Premises" vertex="1">
+          <mxGeometry height="130" width="740" x="210" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="onprem_srv" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3e6;strokeColor=#d9822b;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;Redundant servers&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="290" x="250" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="onprem_net" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3e6;strokeColor=#d9822b;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;Redundant network devices&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="330" x="580" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="monitoring" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f4ea;strokeColor=#34a853;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" value="&lt;b&gt;Monitoring&lt;/b&gt;&lt;br&gt;Logging&lt;br&gt;Alerting" vertex="1">
+          <mxGeometry height="660" width="140" x="1020" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="users" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;" target="dns" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="dns" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;" target="lb" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="lb" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;" target="app1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="lb" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;" target="app2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="app1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;" target="db_pri" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="app2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;" target="db_pri" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="db_pri" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;" target="db_stby" value="replication">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pathA" edge="1" parent="1" style="rounded=0;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" value="Path A: private circuit">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="560" as="sourcePoint" />
+            <mxPoint x="395" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pathB" edge="1" parent="1" style="rounded=0;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" value="Path B: VPN over internet">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="745" y="560" as="sourcePoint" />
+            <mxPoint x="745" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_log1" edge="1" parent="1" style="rounded=0;html=1;strokeColor=#5f6368;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" value="logs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="250" as="sourcePoint" />
+            <mxPoint x="1020" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_log2" edge="1" parent="1" style="rounded=0;html=1;strokeColor=#5f6368;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" value="logs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="625" as="sourcePoint" />
+            <mxPoint x="1020" y="625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,12 @@
+LOCAL POLICY SIMULATION (no AWS account contacted)
+Role         Action                      Resource         MFA   Decision         Check
+CloudAdmin   iam:CreateRole              *                yes   ALLOW            PASS
+CloudAdmin   iam:CreateRole              *                no    DENY (implicit)  PASS
+Developer    lambda:UpdateFunctionCode   sample-app-api   no    ALLOW            PASS
+Developer    lambda:UpdateFunctionCode   payroll          no    DENY (implicit)  PASS
+Developer    iam:CreateUser              *                no    DENY (explicit)  PASS
+Auditor      cloudtrail:LookupEvents     *                no    ALLOW            PASS
+Auditor      ec2:TerminateInstances      *                no    DENY (implicit)  PASS
+ReadOnly     ec2:DescribeInstances       *                no    ALLOW            PASS
+ReadOnly     ec2:RunInstances            *                no    DENY (implicit)  PASS
+9/9 as expected
