@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-09T21:42:00.000Z" agent="Gemini" version="24.7.17" type="device">
+  <diagram id="lab9-zero-trust" name="Lab 9 - Zero Trust Security Model">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="540" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="user_dev" value="&lt;b&gt;User / Device&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f4ea;strokeColor=#34a853;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" vertex="1" parent="1">
+          <mxGeometry x="30" y="80" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="idp" value="&lt;b&gt;Identity Provider&lt;/b&gt;&lt;br&gt;MFA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f0fe;strokeColor=#4285f4;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" vertex="1" parent="1">
+          <mxGeometry x="240" y="80" width="175" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="policy_dec" value="&lt;b&gt;Policy Decision&lt;/b&gt;&lt;br&gt;RBAC / ABAC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f0fe;strokeColor=#4285f4;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" vertex="1" parent="1">
+          <mxGeometry x="475" y="80" width="175" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="api_gw" value="&lt;b&gt;API Gateway&lt;/b&gt;&lt;br&gt;AuthZ, rate limit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f0fe;strokeColor=#4285f4;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" vertex="1" parent="1">
+          <mxGeometry x="710" y="80" width="175" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="web_app" value="&lt;b&gt;Web/App Service&lt;/b&gt;&lt;br&gt;Private subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f0fe;strokeColor=#4285f4;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" vertex="1" parent="1">
+          <mxGeometry x="945" y="80" width="175" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="&lt;b&gt;Database&lt;/b&gt;&lt;br&gt;Encrypted" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3e6;strokeColor=#d9822b;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontColor=#1e1e1e;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="80" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="central_logs" value="Central logs, audit trail and security alerts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f4ea;strokeColor=#34a853;strokeWidth=1.5;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#1e1e1e;" vertex="1" parent="1">
+          <mxGeometry x="30" y="320" width="1300" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tls1" value="TLS" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="user_dev" target="idp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tls2" value="TLS" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="idp" target="policy_dec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tls3" value="TLS" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="policy_dec" target="api_gw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tls4" value="TLS" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="api_gw" target="web_app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tls5" value="TLS" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="web_app" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_logs_1" value="logs" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="327" y="160" as="sourcePoint" />
+            <mxPoint x="327" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_logs_2" value="logs" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="562" y="160" as="sourcePoint" />
+            <mxPoint x="562" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_logs_3" value="logs" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="797" y="160" as="sourcePoint" />
+            <mxPoint x="797" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_logs_4" value="logs" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1032" y="160" as="sourcePoint" />
+            <mxPoint x="1032" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_logs_5" value="logs" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#5f6368;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#3c4043;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1255" y="160" as="sourcePoint" />
+            <mxPoint x="1255" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
